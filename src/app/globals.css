@@ -1,0 +1,68 @@
+:root {
+  --bg-color: #0d0d0d;
+  --bg-gradient: linear-gradient(135deg, #1a1a1a 0%, #050505 100%);
+  --text-primary: #f0f0f0;
+  --text-secondary: #a0a0a0;
+  --accent-silver: #d4d4d4;
+  --accent-silver-dark: #8c8c8c;
+  --neon-glow: rgba(212, 212, 212, 0.2);
+  --card-bg: rgba(25, 25, 25, 0.6);
+  --card-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-gradient);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-inter), sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-orbitron), sans-serif;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #c0c5ce;
+  letter-spacing: 1px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+}
+
+/* Metallic text effect */
+.text-metallic {
+  background: linear-gradient(to right, #ffffff 0%, #a0a0a0 50%, #ffffff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
